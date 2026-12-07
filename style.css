@@ -149,6 +149,33 @@ h3 {
     to {
         opacity: 1;
         transform: scale(1);
+
+        .reveal-btn {
+    background: linear-gradient(45deg, #ff4081, #ff9a9e);
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    cursor: pointer;
+    box-shadow: 0 5px 15px #ff69b480;
+    transition: 0.3s;
+}
+
+.reveal-btn:hover {
+    transform: scale(1.08);
+}
+
+.hidden-message {
+    display: none;
+    margin-top: 25px;
+    animation: appear 1.5s ease;
+}
+
+.hidden-message.show {
+    display: block;
+}
       
     }
 }
