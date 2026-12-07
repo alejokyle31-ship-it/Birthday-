@@ -81,16 +81,20 @@ h2 {
 }
 
 p {
+    font-family: 'Parisienne', cursive;
+    font-size: 23px;
     color: #666;
-    line-height: 1.8;
-    margin-bottom: 15px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    text-align: center;
 }
 
 .message {
-    color: #ff4f81;
+    font-family: 'Parisienne', cursive;
+    font-size: 26px;
+    color: #ff4081;
     font-weight: bold;
 }
-
 h3 {
     color: #ff4f81;
     margin-top: 25px;
