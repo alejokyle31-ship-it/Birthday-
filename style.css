@@ -43,13 +43,11 @@ h2 {
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&display=swap');
 
 .name {
-    font-family: 'Dancing Script', cursive;
+    font-family: 'Parisienne', cursive;
     font-size: 52px;
-    font-weight: 700;
-    font-style: italic;
+    font-weight: 400;
     color: #ff4081;
     text-shadow: 2px 3px 5px #ffb6c1;
-    letter-spacing: 1px;
     margin-bottom: 20px;
 }
 .profile {
