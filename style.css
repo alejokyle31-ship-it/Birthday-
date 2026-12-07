@@ -130,25 +130,33 @@ h3 {
     text-align: center;
 }
 
-/* REVEAL MESSAGE BUTTON */
+/* SUBTLE SHOW / HIDE BUTTON */
 
 .reveal-btn {
     display: inline-block;
-    background: linear-gradient(45deg, #ff4081, #ff9a9e);
-    color: white;
-    border: none;
-    padding: 15px 25px;
-    border-radius: 30px;
-    font-size: 16px;
+    background: #fff0f5;
+    color: #d97998;
+    border: 1px solid #f8d5e0;
+    padding: 12px 22px;
+    border-radius: 25px;
+    font-size: 14px;
     font-family: 'Poppins', sans-serif;
     cursor: pointer;
-    box-shadow: 0 5px 15px #ff69b480;
-    transition: 0.3s;
+    box-shadow: 0 3px 10px #ffb6c120;
+    transition: all 0.3s ease;
     margin-top: 15px;
+    letter-spacing: 0.3px;
 }
 
 .reveal-btn:hover {
-    transform: scale(1.08);
+    background: #ffe4ed;
+    color: #ff4081;
+    box-shadow: 0 4px 12px #ffb6c140;
+    transform: translateY(-2px);
+}
+
+.reveal-btn:active {
+    transform: scale(0.97);
 }
 
 /* HIDDEN BIRTHDAY MESSAGE */
@@ -233,5 +241,10 @@ h3 {
 
     .message {
         font-size: 23px;
+    }
+
+    .reveal-btn {
+        font-size: 13px;
+        padding: 11px 19px;
     }
 }
