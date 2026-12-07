@@ -26,9 +26,14 @@
 
             <div class="cake">🎂</div>
 
-            <!-- OPEN MESSAGE BUTTON -->
-            <button class="reveal-btn" onclick="showMessage()">
-                💌 Press to Open Your Message
+            <!-- SHOW / HIDE MESSAGE BUTTON -->
+            <button
+                class="reveal-btn"
+                id="toggleButton"
+                onclick="toggleMessage()">
+
+                💌 Open Your Birthday Message
+
             </button>
 
             <!-- HIDDEN BIRTHDAY MESSAGE -->
@@ -90,17 +95,32 @@
 
     </div>
 
-    <!-- JAVASCRIPT -->
+    <!-- JAVASCRIPT: SHOW AND HIDE MESSAGE -->
     <script>
-        function showMessage() {
 
-            document.getElementById("hiddenMessage")
-                .classList.add("show");
+        function toggleMessage() {
 
-            document.querySelector(".reveal-btn")
-                .style.display = "none";
+            const message = document.getElementById("hiddenMessage");
+            const button = document.getElementById("toggleButton");
+
+            if (message.classList.contains("show")) {
+
+                // HIDE MESSAGE
+                message.classList.remove("show");
+
+                button.innerHTML = "💌 Open Your Birthday Message";
+
+            } else {
+
+                // SHOW MESSAGE
+                message.classList.add("show");
+
+                button.innerHTML = "💗 Hide Your Message";
+
+            }
 
         }
+
     </script>
 
 </body>
