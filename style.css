@@ -40,6 +40,15 @@ h2 {
     color: #555;
     font-size: 20px;
 }
+
+.name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 42px;
+    font-weight: 700;
+    color: #ff4081;
+    text-shadow: 2px 3px 5px #ffb6c1;
+}
+
 .profile {
     width: 180px;
     height: 180px;
